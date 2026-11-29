@@ -10,11 +10,16 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="theme-color" content="#102B47" />
 		<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23102B47'/%3E%3Crect x='12' y='34' width='10' height='18' rx='2' fill='%237FB6EA'/%3E%3Crect x='27' y='22' width='10' height='30' rx='2' fill='%23fff'/%3E%3Crect x='42' y='12' width='10' height='40' rx='2' fill='%237FB6EA'/%3E%3C/svg%3E" />
-		<meta name="description" content="Portafolio digital de Manfred Villalobos: proyectos de gestión, modelado y visualización de datos en Power BI y SQL." />
+		<meta name="description" content="Portafolio digital de Manfred Villalobos, economista agrícola y analista de datos: proyectos de gestión, modelado y visualización de datos en Power BI, SQL, Python y R." />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" />
 		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/portfolio.css" />
 	</head>
 	<body>
 		<a class="skip-link" href="#contenido">Saltar al contenido</a>
+		<div class="read-progress" aria-hidden="true"><span></span></div>
 		<div id="page-wrapper">
 			<div id="inicio"></div>
 
@@ -30,6 +35,7 @@
 								<a href="#inicio">Inicio</a>
 								<a href="#habilidades">Habilidades</a>
 								<a href="#proyectos">Proyectos</a>
+								<a href="#metodo">Método</a>
 								<a href="#sobre-mi">Sobre mí</a>
 								<a href="#contacto">Contacto</a>
 							</nav>
@@ -38,44 +44,76 @@
 				</header>
 
 			<main id="contenido" tabindex="-1">
-				<h1 class="sr-only">Manfred Villalobos, portafolio de datos</h1>
 
 			<!-- Banner -->
-				<section id="header" aria-label="Presentación">
+				<section id="header" aria-labelledby="hero-titulo">
 					<div id="banner">
 						<div class="container">
 							<div class="row">
 								<div class="col-6 col-12-medium">
 
 									<!-- Banner Copy -->
-										<p>
-											Economista agrícola. Convierto datos en información para decidir,
-											con <strong>Power BI</strong> y <strong>SQL</strong>, y con visuales en <strong>Python</strong> y <strong>R</strong>.
+										<p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Economista agrícola &middot; Análisis de datos</p>
+										<h1 id="hero-titulo" class="hero-title">
+											Convierto datos en
+											<span class="hero-rotator" data-words="decisiones|hallazgos|recomendaciones|información confiable">decisiones</span>
+										</h1>
+										<p class="hero-lead">
+											Modelo, depuro y visualizo datos con <strong>Power BI</strong> y <strong>SQL</strong>,
+											y complemento el análisis con <strong>Python</strong> y <strong>R</strong>.
+											Cada proyecto parte de una pregunta y termina en una recomendación.
 										</p>
-										<a href="#proyectos" class="button-large">Ver mis proyectos</a>
+										<div class="hero-actions">
+											<a href="#proyectos" class="button-large">Ver mis proyectos</a>
+											<a href="#sobre-mi" class="button-ghost">Conocerme</a>
+										</div>
 
 								</div>
 								<div class="col-6 col-12-medium imp-medium">
 
 									<!-- Banner Image -->
-										<div class="bordered-feature-image"><img src="images/banner-datos.svg" alt="" /></div>
+										<div class="bordered-feature-image hero-visual"><img src="images/banner-datos.svg" alt="" width="600" height="400" /></div>
 
 								</div>
 							</div>
+
+							<!-- Indicadores del portafolio -->
+								<ul class="kpi-strip" aria-label="El portafolio en cifras">
+									<li class="kpi">
+										<span class="kpi-value" data-count="3">3</span>
+										<span class="kpi-label">casos documentados de principio a fin</span>
+									</li>
+									<li class="kpi">
+										<span class="kpi-value" data-count="10084">10&nbsp;084</span>
+										<span class="kpi-label">transacciones perfiladas y depuradas</span>
+									</li>
+									<li class="kpi">
+										<span class="kpi-value" data-count="16">16</span>
+										<span class="kpi-label">relaciones modeladas y verificadas contra SQL</span>
+									</li>
+									<li class="kpi">
+										<span class="kpi-value" data-count="42">42</span>
+										<span class="kpi-label">fechas corregidas con trazabilidad</span>
+									</li>
+								</ul>
 						</div>
 					</div>
 				</section>
 
 			<!-- Habilidades -->
-				<section id="habilidades" aria-label="Habilidades">
+				<section id="habilidades" aria-labelledby="habilidades-titulo">
 					<div class="container">
+						<header class="section-head section-head--dark reveal">
+							<p class="section-kicker">01 &middot; Habilidades</p>
+							<h2 id="habilidades-titulo" class="section-title">Herramientas al servicio de una pregunta</h2>
+						</header>
 						<div class="row">
-							<div class="col-3 col-6-medium col-12-small">
+							<div class="col-3 col-6-medium col-12-small reveal">
 
 								<!-- Habilidad #1 -->
-									<section>
+									<section class="skill">
 										<div class="bordered-feature-image"><img src="images/habilidad-powerbi.svg" alt="" /></div>
-										<h2>Power BI</h2>
+										<h3>Power BI</h3>
 										<p>
 											Modelado de datos en esquemas de estrella y de constelación de hechos,
 											transformación con <strong>Power Query</strong> y medidas <strong>DAX</strong> básicas.
@@ -84,12 +122,12 @@
 									</section>
 
 							</div>
-							<div class="col-3 col-6-medium col-12-small">
+							<div class="col-3 col-6-medium col-12-small reveal">
 
 								<!-- Habilidad #2 -->
-									<section>
+									<section class="skill">
 										<div class="bordered-feature-image"><img src="images/habilidad-sql.svg" alt="" /></div>
-										<h2>SQL</h2>
+										<h3>SQL</h3>
 										<p>
 											Consultas de lectura en <strong>SQL Server</strong> para explorar tablas de hechos y
 											dimensiones, determinar el grano de cada tabla y verificar que los totales
@@ -98,53 +136,137 @@
 									</section>
 
 							</div>
-							<div class="col-3 col-6-medium col-12-small">
+							<div class="col-3 col-6-medium col-12-small reveal">
 
 								<!-- Habilidad #3 -->
-									<section>
+									<section class="skill">
 										<div class="bordered-feature-image"><img src="images/habilidad-python.svg" alt="" /></div>
-										<h2>Python y R</h2>
+										<h3>Python y R</h3>
 										<p>
-											Conocimientos básicos. Se usan <strong>pandas</strong> y Matplotlib para analizar y graficar, y en el
-											Caso 3 se integran scripts de Python y de R dentro de Power BI.
+											Conocimientos básicos. Uso <strong>pandas</strong> y Matplotlib para analizar y graficar, y en el
+											Caso 3 integré scripts de Python y de R dentro de Power BI.
 										</p>
 									</section>
 
 							</div>
-							<div class="col-3 col-6-medium col-12-small">
+							<div class="col-3 col-6-medium col-12-small reveal">
 
 								<!-- Habilidad #4 -->
-									<section>
+									<section class="skill">
 										<div class="bordered-feature-image"><img src="images/habilidad-storytelling.svg" alt="" /></div>
-										<h2>Visualización y storytelling</h2>
+										<h3>Visualización y storytelling</h3>
 										<p>
-											Los resultados se presentan con títulos que enuncian el hallazgo, pocos
+											Presento los resultados con títulos que enuncian el hallazgo, pocos
 											indicadores bien elegidos y recomendaciones dirigidas a quien toma la decisión.
 										</p>
 									</section>
 
 							</div>
 						</div>
+
+						<!-- Matriz herramienta x proyecto -->
+							<div class="matrix-wrap reveal">
+								<table class="skill-matrix" id="skill-matrix">
+									<caption>
+										<span class="matrix-title">¿Dónde apliqué cada herramienta?</span>
+										<span class="matrix-hint">Pase el cursor o el foco por una fila o columna. Al elegir una herramienta se filtran los proyectos.</span>
+									</caption>
+									<thead>
+										<tr>
+											<th scope="col">Herramienta</th>
+											<th scope="col"><a href="#caso-1">Caso 1</a></th>
+											<th scope="col"><a href="#caso-2">Caso 2</a></th>
+											<th scope="col"><a href="#caso-3">Caso 3</a></th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr>
+											<th scope="row"><button type="button" class="matrix-filter" data-filter="powerbi">Power BI</button></th>
+											<td data-on="1"><span class="sr-only">Sí</span></td>
+											<td data-on="1"><span class="sr-only">Sí</span></td>
+											<td data-on="1"><span class="sr-only">Sí</span></td>
+										</tr>
+										<tr>
+											<th scope="row"><button type="button" class="matrix-filter" data-filter="powerquery">Power Query</button></th>
+											<td data-on="1"><span class="sr-only">Sí</span></td>
+											<td data-on="1"><span class="sr-only">Sí</span></td>
+											<td data-on="1"><span class="sr-only">Sí</span></td>
+										</tr>
+										<tr>
+											<th scope="row"><button type="button" class="matrix-filter" data-filter="sql">SQL Server</button></th>
+											<td data-on="0"><span class="sr-only">No</span></td>
+											<td data-on="1"><span class="sr-only">Sí</span></td>
+											<td data-on="0"><span class="sr-only">No</span></td>
+										</tr>
+										<tr>
+											<th scope="row"><button type="button" class="matrix-filter" data-filter="modelado">Modelado dimensional</button></th>
+											<td data-on="0"><span class="sr-only">No</span></td>
+											<td data-on="1"><span class="sr-only">Sí</span></td>
+											<td data-on="0"><span class="sr-only">No</span></td>
+										</tr>
+										<tr>
+											<th scope="row"><button type="button" class="matrix-filter" data-filter="python">Python</button></th>
+											<td data-on="0"><span class="sr-only">No</span></td>
+											<td data-on="0"><span class="sr-only">No</span></td>
+											<td data-on="1"><span class="sr-only">Sí</span></td>
+										</tr>
+										<tr>
+											<th scope="row"><button type="button" class="matrix-filter" data-filter="r">R</button></th>
+											<td data-on="0"><span class="sr-only">No</span></td>
+											<td data-on="0"><span class="sr-only">No</span></td>
+											<td data-on="1"><span class="sr-only">Sí</span></td>
+										</tr>
+										<tr>
+											<th scope="row"><button type="button" class="matrix-filter" data-filter="storytelling">Storytelling</button></th>
+											<td data-on="1"><span class="sr-only">Sí</span></td>
+											<td data-on="1"><span class="sr-only">Sí</span></td>
+											<td data-on="1"><span class="sr-only">Sí</span></td>
+										</tr>
+									</tbody>
+								</table>
+							</div>
 					</div>
 				</section>
 
 			<!-- Proyectos -->
-				<section id="proyectos" aria-label="Proyectos">
+				<section id="proyectos" aria-labelledby="proyectos-titulo">
 					<div class="container">
-						<div class="row aln-center">
-							<div class="col-4 col-12-medium">
+						<header class="section-head reveal">
+							<p class="section-kicker">02 &middot; Proyectos</p>
+							<h2 id="proyectos-titulo" class="section-title">Casos de análisis documentados</h2>
+							<p class="section-intro">Cada caso documenta el problema, los datos, la transformación, el modelo y la visualización.</p>
+						</header>
 
-								<!-- Proyecto Power BI -->
-									<section>
+						<!-- Filtro por herramienta -->
+							<div class="filter-bar reveal" role="group" aria-label="Filtrar proyectos por herramienta">
+								<button type="button" class="chip" data-filter="all" aria-pressed="true">Todos</button>
+								<button type="button" class="chip" data-filter="powerbi" aria-pressed="false">Power BI</button>
+								<button type="button" class="chip" data-filter="sql" aria-pressed="false">SQL</button>
+								<button type="button" class="chip" data-filter="modelado" aria-pressed="false">Modelado</button>
+								<button type="button" class="chip" data-filter="python" aria-pressed="false">Python</button>
+								<button type="button" class="chip" data-filter="r" aria-pressed="false">R</button>
+								<p class="filter-status" id="filter-status" aria-live="polite">Mostrando 3 de 3 proyectos</p>
+							</div>
+
+						<div class="row aln-center project-grid">
+							<div class="col-4 col-12-medium project-col reveal" data-tools="powerbi powerquery storytelling">
+
+								<!-- Proyecto Caso 1 -->
+									<section class="project" id="caso-1">
 										<header>
-											<h2>Vender más no es ganar más</h2>
+											<p class="project-index">Caso 01</p>
+											<h3>Vender más no es ganar más</h3>
 											<p class="subtitle">Power BI &middot; Power Query &middot; Storytelling</p>
 										</header>
-										<a href="images/caso1-ventas.png" class="feature-image"><img src="images/caso1-ventas.png" alt="Dashboard de Power BI que compara ventas, ganancias y margen por categoría y subcategoría" /></a>
+										<a href="images/caso1-ventas.png" class="feature-image"><img src="images/caso1-ventas.png" alt="Dashboard de Power BI que compara ventas, ganancias y margen por categoría y subcategoría" loading="lazy" /></a>
+										<dl class="project-metrics">
+											<div><dt>Transacciones</dt><dd>10&nbsp;084</dd></div>
+											<div><dt>Duplicados eliminados</dt><dd>90</dd></div>
+										</dl>
 										<p>
 											¿Qué categorías y subcategorías generan más ventas y cuáles más ganancias?
-											Diagnóstico y depuración de un dataset comercial de 10&nbsp;084 transacciones
-											y dashboard de una página dirigido a mandos gerenciales.
+											Diagnóstico y depuración de un dataset comercial y dashboard de una página
+											dirigido a mandos gerenciales.
 										</p>
 										<ul class="check-list">
 											<li>Perfilamiento en Power Query: 90 duplicados eliminados y 8 registros con error tratados sin perder información</li>
@@ -155,56 +277,67 @@
 									</section>
 
 							</div>
-							<div class="col-4 col-6-medium col-12-small">
+							<div class="col-4 col-6-medium col-12-small project-col reveal" data-tools="powerbi powerquery sql modelado storytelling">
 
 								<!-- Proyecto Caso 2 -->
-									<section>
+									<section class="project" id="caso-2">
 										<header>
-											<h2>Una constelación para una cadena minorista</h2>
+											<p class="project-index">Caso 02</p>
+											<h3>Una constelación para una cadena minorista</h3>
 											<p class="subtitle">SQL Server &middot; Power Query &middot; Power BI</p>
 										</header>
-										<a href="images/caso2-dashboard-panorama.png" class="feature-image"><img src="images/caso2-dashboard-panorama.png" alt="Dashboard de Power BI con ventas por año, por país, por categoría y margen por categoría de ContosoRetailDW" /></a>
+										<a href="images/caso2-dashboard-panorama.png" class="feature-image"><img src="images/caso2-dashboard-panorama.png" alt="Dashboard de Power BI con ventas por año, por país, por categoría y margen por categoría de ContosoRetailDW" loading="lazy" /></a>
+										<dl class="project-metrics">
+											<div><dt>Tablas de hechos</dt><dd>3</dd></div>
+											<div><dt>Dimensiones</dt><dd>7</dd></div>
+											<div><dt>Relaciones</dt><dd>16</dd></div>
+										</dl>
 										<p>
 											Modelo de constelación de hechos sobre ContosoRetailDW que integra ventas por
-											canal, ventas en l&iacute;nea e inventario mediante dimensiones compartidas, y
-											dashboard dirigido a la gerencia comercial: &iquest;c&oacute;mo evolucionan las
-											ventas, qu&eacute; categor&iacute;as aportan m&aacute;s y d&oacute;nde se concentran?
+											canal, ventas en línea e inventario mediante dimensiones compartidas, y
+											dashboard dirigido a la gerencia comercial: ¿cómo evolucionan las
+											ventas, qué categorías aportan más y dónde se concentran?
 										</p>
 										<ul class="check-list">
-											<li>Modelo: 3 tablas de hechos, 7 dimensiones y 16 relaciones, con totales verificados contra SQL Server</li>
-											<li>Hallazgo de calidad de datos: FactSales ya inclu&iacute;a el canal en l&iacute;nea; se excluy&oacute; para no duplicar las ventas de FactOnlineSales</li>
-											<li>Resultado: las ventas caen 24&nbsp;% entre 2007 y 2009, pero el canal en l&iacute;nea resiste mejor</li>
+											<li>Modelo con totales verificados contra SQL Server</li>
+											<li>Hallazgo de calidad de datos: FactSales ya incluía el canal en línea; se excluyó para no duplicar las ventas de FactOnlineSales</li>
+											<li>Resultado: las ventas caen 24&nbsp;% entre 2007 y 2009, pero el canal en línea resiste mejor</li>
 										</ul>
 										<div class="button-row">
-											<a href="images/caso2-modelo.png" class="button">Ver modelo</a>
+											<a href="images/caso2-modelo.png" class="button button-secondary">Ver modelo</a>
 											<a href="proyectos/caso-2/Caso-2-documentacion.pdf" class="button" aria-label="Ver proyecto: Una constelación para una cadena minorista">Ver proyecto</a>
 										</div>
 									</section>
 
 							</div>
-							<div class="col-4 col-6-medium col-12-small">
+							<div class="col-4 col-6-medium col-12-small project-col reveal" data-tools="powerbi powerquery python r storytelling">
 
 								<!-- Proyecto Caso 3 -->
-									<section>
+									<section class="project" id="caso-3">
 										<header>
-											<h2>&iquest;Qu&eacute; explica el beneficio de Superstore?</h2>
+											<p class="project-index">Caso 03</p>
+											<h3>¿Qué explica el beneficio de Superstore?</h3>
 											<p class="subtitle">Power BI &middot; Python &middot; R</p>
 										</header>
-										<a href="images/caso3-fig3.png" class="feature-image"><img src="images/caso3-fig3.png" alt="Dashboard de Power BI con mapas de calor de correlaci&oacute;n hechos en Python, beneficio por subcategor&iacute;a y ventas contra beneficio" /></a>
+										<a href="images/caso3-fig3.png" class="feature-image"><img src="images/caso3-fig3.png" alt="Dashboard de Power BI con mapas de calor de correlación hechos en Python, beneficio por subcategoría y ventas contra beneficio" loading="lazy" /></a>
+										<dl class="project-metrics">
+											<div><dt>Fechas corregidas</dt><dd>42</dd></div>
+											<div><dt>Pedidos tardíos</dt><dd>1&nbsp;de&nbsp;3</dd></div>
+										</dl>
 										<p>
 											Dashboard sobre las ventas de Superstore (2019&ndash;2020) que responde tres preguntas:
-											qu&eacute; variables se asocian con el beneficio, si la entrega a tiempo difiere por regi&oacute;n o
-											categor&iacute;a, y qu&eacute; tendencia siguen las ventas. Las visualizaciones avanzadas se
+											qué variables se asocian con el beneficio, si la entrega a tiempo difiere por región o
+											categoría, y qué tendencia siguen las ventas. Las visualizaciones avanzadas se
 											hicieron con scripts de Python y R dentro de Power BI.
 										</p>
 										<ul class="check-list">
-											<li>Limpieza en Power Query: 42 fechas de env&iacute;o con el a&ntilde;o equivocado corregidas, con una columna que deja la trazabilidad</li>
-											<li>Tres visuales avanzados: correlaciones de Pearson y Spearman (Python), prueba chi-cuadrado (R) y pron&oacute;stico con estacionalidad (R)</li>
-											<li>Hallazgo: el beneficio se asocia con el precio y el margen, no con las unidades; 1 de cada 3 pedidos llega tarde</li>
+											<li>Limpieza en Power Query: fechas de envío con el año equivocado corregidas, con una columna que deja la trazabilidad</li>
+											<li>Tres visuales avanzados: correlaciones de Pearson y Spearman (Python), prueba chi-cuadrado (R) y pronóstico con estacionalidad (R)</li>
+											<li>Hallazgo: el beneficio se asocia con el precio y el margen, no con las unidades</li>
 										</ul>
 										<div class="button-row">
-											<a href="images/caso3-fig2.png" class="button">Ver panorama</a>
-											<a href="proyectos/caso-3/Caso-3-documentacion.pdf" class="button" aria-label="Ver proyecto: &iquest;Qu&eacute; explica el beneficio de Superstore?">Ver proyecto</a>
+											<a href="images/caso3-fig2.png" class="button button-secondary">Ver panorama</a>
+											<a href="proyectos/caso-3/Caso-3-documentacion.pdf" class="button" aria-label="Ver proyecto: ¿Qué explica el beneficio de Superstore?">Ver proyecto</a>
 										</div>
 									</section>
 
@@ -213,43 +346,180 @@
 					</div>
 				</section>
 
-			<!-- Sobre mí / Contacto -->
-				<section id="footer">
+			<!-- Método de trabajo -->
+				<section id="metodo" aria-labelledby="metodo-titulo">
+					<div class="container">
+						<header class="section-head reveal">
+							<p class="section-kicker">03 &middot; Método</p>
+							<h2 id="metodo-titulo" class="section-title">Cómo trabajo un análisis</h2>
+							<p class="section-intro">Cinco etapas que repito en cada caso. Seleccione una para ver cómo la apliqué.</p>
+						</header>
+
+						<div class="process reveal">
+							<div class="process-steps" role="tablist" aria-label="Etapas del análisis">
+								<button type="button" role="tab" id="tab-pregunta" aria-controls="panel-pregunta" aria-selected="true" class="process-step">
+									<span class="step-num">01</span><span class="step-name">Pregunta</span>
+								</button>
+								<button type="button" role="tab" id="tab-datos" aria-controls="panel-datos" aria-selected="false" tabindex="-1" class="process-step">
+									<span class="step-num">02</span><span class="step-name">Datos</span>
+								</button>
+								<button type="button" role="tab" id="tab-transformacion" aria-controls="panel-transformacion" aria-selected="false" tabindex="-1" class="process-step">
+									<span class="step-num">03</span><span class="step-name">Transformación</span>
+								</button>
+								<button type="button" role="tab" id="tab-modelo" aria-controls="panel-modelo" aria-selected="false" tabindex="-1" class="process-step">
+									<span class="step-num">04</span><span class="step-name">Modelo</span>
+								</button>
+								<button type="button" role="tab" id="tab-visualizacion" aria-controls="panel-visualizacion" aria-selected="false" tabindex="-1" class="process-step">
+									<span class="step-num">05</span><span class="step-name">Visualización</span>
+								</button>
+							</div>
+
+							<div class="process-panels">
+								<div role="tabpanel" id="panel-pregunta" aria-labelledby="tab-pregunta" class="process-panel" tabindex="0">
+									<h3>Empezar por la decisión, no por los datos</h3>
+									<p>Defino quién va a usar el análisis y qué necesita decidir. La pregunta delimita qué datos hacen falta y qué indicadores conviene mostrar.</p>
+									<p class="process-example"><span>En la práctica &middot; Caso 1</span> ¿Qué categorías generan más ventas y cuáles más ganancias? La respuesta iba dirigida a mandos gerenciales.</p>
+								</div>
+								<div role="tabpanel" id="panel-datos" aria-labelledby="tab-datos" class="process-panel" tabindex="0" hidden>
+									<h3>Conocer la fuente antes de usarla</h3>
+									<p>Exploro las tablas en su origen para entender qué representa cada fila (el grano) y cómo se relacionan los hechos con las dimensiones.</p>
+									<p class="process-example"><span>En la práctica &middot; Caso 2</span> Consultas de lectura en SQL Server sobre ContosoRetailDW para identificar el grano de cada tabla de hechos.</p>
+								</div>
+								<div role="tabpanel" id="panel-transformacion" aria-labelledby="tab-transformacion" class="process-panel" tabindex="0" hidden>
+									<h3>Depurar sin perder información</h3>
+									<p>Perfilo las columnas, trato duplicados y errores en Power Query y dejo constancia de cada corrección para que el resultado sea trazable.</p>
+									<p class="process-example"><span>En la práctica &middot; Casos 1 y 3</span> 90 duplicados eliminados y 8 registros con error tratados; 42 fechas de envío corregidas con una columna de trazabilidad.</p>
+								</div>
+								<div role="tabpanel" id="panel-modelo" aria-labelledby="tab-modelo" class="process-panel" tabindex="0" hidden>
+									<h3>Un modelo que cuadra con el origen</h3>
+									<p>Construyo esquemas de estrella o de constelación y verifico que los totales del modelo coincidan con la base de datos antes de visualizar.</p>
+									<p class="process-example"><span>En la práctica &middot; Caso 2</span> 3 tablas de hechos, 7 dimensiones y 16 relaciones. Al verificar, detecté que FactSales ya incluía el canal en línea y lo excluí para no duplicar ventas.</p>
+								</div>
+								<div role="tabpanel" id="panel-visualizacion" aria-labelledby="tab-visualizacion" class="process-panel" tabindex="0" hidden>
+									<h3>Títulos que dicen el hallazgo</h3>
+									<p>Elijo pocos indicadores, escribo títulos que enuncian la conclusión y cierro con una recomendación concreta para quien decide.</p>
+									<p class="process-example"><span>En la práctica &middot; Casos 1 y 3</span> «Usar el margen, no solo el volumen de ventas, como indicador de decisión»; visuales de correlación, chi-cuadrado y pronóstico con Python y R.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+			<!-- Sobre mí -->
+				<section id="sobre-mi" aria-labelledby="sobre-mi-titulo">
+					<div class="container">
+						<header class="section-head reveal">
+							<p class="section-kicker">04 &middot; Sobre mí</p>
+							<h2 id="sobre-mi-titulo" class="section-title">Datos con contexto agroalimentario</h2>
+						</header>
+
+						<div class="about">
+
+							<!-- Tarjeta de perfil -->
+								<aside class="profile-card reveal" aria-label="Perfil profesional">
+									<!-- Para usar una fotografía, reemplace el div .avatar por:
+									     <img class="avatar" src="images/foto-perfil.jpg" alt="Manfred Villalobos Sandoval" width="132" height="132" /> -->
+									<div class="avatar" aria-hidden="true">MV</div>
+									<p class="profile-name">Manfred Villalobos Sandoval</p>
+									<p class="profile-role">Economista agrícola &middot; Análisis de datos</p>
+									<ul class="profile-facts">
+										<li><span>Formación</span>Universidad de Costa Rica</li>
+										<li><span>Enfoque</span>Sector agroalimentario y bioeconomía</li>
+										<li><span>Herramientas</span>Power BI &middot; SQL &middot; Python &middot; R</li>
+									</ul>
+									<p class="profile-status"><span class="status-dot" aria-hidden="true"></span> Abierto a proyectos y colaboraciones</p>
+									<div class="profile-links">
+										<a href="https://www.linkedin.com/in/manfred-villalobos-sandoval-249810320/" class="button">LinkedIn</a>
+										<a href="https://github.com/Manfred163" class="button button-secondary">GitHub</a>
+									</div>
+								</aside>
+
+							<!-- Relato profesional -->
+								<div class="about-body">
+									<div class="reveal">
+										<p class="about-lead">
+											Soy economista agrícola y estudiante de la Licenciatura en Bioeconomía en la
+											Universidad de Costa Rica. Me interesa que los datos del sector agroalimentario
+											se traduzcan en decisiones mejor fundamentadas.
+										</p>
+										<p>
+											Mi formación en economía me da una mirada orientada a costos, márgenes y
+											tomadores de decisión; las herramientas de datos me permiten sostener esa mirada
+											con evidencia verificable. He participado en investigación en el CIEDA y en la
+											Estación Experimental Agrícola Fabio Baudrit Moreno, y en el curso de Gestión y
+											Visualización de Datos trabajé con Power BI, SQL, Python y R.
+										</p>
+									</div>
+
+									<h3 class="about-subtitle reveal">Lo que aporto a un equipo</h3>
+									<ul class="value-list">
+										<li class="reveal">
+											<p class="value-title">Rigor con los datos</p>
+											<p>Verifico que los totales cuadren con la fuente y documento cada corrección.</p>
+										</li>
+										<li class="reveal">
+											<p class="value-title">Criterio económico</p>
+											<p>Leo los resultados en términos de margen, costo y rentabilidad, no solo de volumen.</p>
+										</li>
+										<li class="reveal">
+											<p class="value-title">Comunicación clara</p>
+											<p>Traduzco el análisis en hallazgos y recomendaciones para quien decide.</p>
+										</li>
+									</ul>
+
+									<h3 class="about-subtitle reveal">Trayectoria</h3>
+									<ol class="timeline">
+										<li class="reveal">
+											<p class="timeline-tag">Formación</p>
+											<p class="timeline-title">Economía Agrícola</p>
+											<p>Base en economía aplicada al sector agroalimentario.</p>
+										</li>
+										<li class="reveal">
+											<p class="timeline-tag">Investigación</p>
+											<p class="timeline-title">CIEDA y Estación Experimental Agrícola Fabio Baudrit Moreno</p>
+											<p>Participación en investigación aplicada al sector agroalimentario.</p>
+										</li>
+										<li class="reveal">
+											<p class="timeline-tag">En curso</p>
+											<p class="timeline-title">Licenciatura en Bioeconomía &middot; Universidad de Costa Rica</p>
+											<p>Curso de Gestión y Visualización de Datos: tres casos documentados que reúne este portafolio.</p>
+										</li>
+									</ol>
+								</div>
+
+						</div>
+					</div>
+				</section>
+
+			<!-- Contacto -->
+				<section id="footer" aria-labelledby="contacto-titulo">
 					<div class="container">
 						<div class="row">
 							<div class="col-8 col-12-medium">
 
-								<section id="sobre-mi">
-									<h2>Sobre mí</h2>
-									<p>
-										Soy Manfred Villalobos Sandoval, economista agrícola y estudiante de la Licenciatura
-										en Bioeconomía en la Universidad de Costa Rica. Mi interés es el análisis de datos
-										aplicado al sector agroalimentario, por lo que he participado en investigación en el
-										CIEDA y en la Estación Experimental Agrícola Fabio Baudrit Moreno. En el curso de
-										Gestión y Visualización de Datos trabajé con Power BI y SQL, y con Python y R
-										dentro de Power BI. Este portafolio reúne los casos del curso, de modo
-										que cada proyecto documenta el problema, los datos, la transformación, el modelo y
-										la visualización.
-									</p>
-									<div>
-										<div class="row">
-											<div class="col-6 col-12-small">
-												<h2 id="contacto">Contacto</h2>
-												<ul class="link-list last-child">
-													<li><a href="mailto:manfredvillaloboss@gmail.com">manfredvillaloboss@gmail.com</a></li>
-													<li><a href="https://www.linkedin.com/in/manfred-villalobos-sandoval-249810320/">LinkedIn</a></li>
-													<li><a href="https://github.com/Manfred163">GitHub</a></li>
-												</ul>
-											</div>
-											<div class="col-6 col-12-small">
-												<h2>Herramientas</h2>
-												<ul class="link-list last-child">
-													<li>Power BI, DAX básico y Power Query</li>
-													<li>SQL Server (consultas de lectura)</li>
-													<li>Python y R dentro de Power BI</li>
-													<li>GitHub</li>
-												</ul>
-											</div>
+								<section id="contacto" class="contact-block">
+									<p class="section-kicker">05 &middot; Contacto</p>
+									<h2 id="contacto-titulo">Conversemos</h2>
+									<div class="row">
+										<div class="col-6 col-12-small">
+											<h3 class="contact-subtitle">Canales</h3>
+											<ul class="link-list last-child">
+												<li class="email-row">
+													<a href="mailto:manfredvillaloboss@gmail.com" id="contact-email">manfredvillaloboss@gmail.com</a>
+													<button type="button" class="copy-btn" data-copy="manfredvillaloboss@gmail.com" aria-label="Copiar correo electrónico">Copiar</button>
+												</li>
+												<li><a href="https://www.linkedin.com/in/manfred-villalobos-sandoval-249810320/">LinkedIn</a></li>
+												<li><a href="https://github.com/Manfred163">GitHub</a></li>
+											</ul>
+										</div>
+										<div class="col-6 col-12-small">
+											<h3 class="contact-subtitle">Herramientas</h3>
+											<ul class="link-list last-child">
+												<li>Power BI, DAX básico y Power Query</li>
+												<li>SQL Server (consultas de lectura)</li>
+												<li>Python y R dentro de Power BI</li>
+												<li>GitHub</li>
+											</ul>
 										</div>
 									</div>
 								</section>
@@ -258,7 +528,7 @@
 							<div class="col-4 col-12-medium imp-medium">
 
 								<!-- Llamado a la acción -->
-									<section>
+									<section class="cta-card">
 										<h2>¿Trabajamos juntos?</h2>
 										<p>
 											Estoy abierto a conversar sobre proyectos de análisis de datos y construcción
@@ -276,10 +546,12 @@
 
 			<!-- Copyright -->
 				<footer id="copyright">
-					&copy; 2026 Manfred Villalobos. Todos los derechos reservados. | Dise&ntilde;o: <a href="https://html5up.net">HTML5 UP</a>
+					&copy; 2026 Manfred Villalobos. Todos los derechos reservados. | Diseño: <a href="https://html5up.net">HTML5 UP</a>
 				</footer>
 
 		</div>
+
+		<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 		<a href="#inicio" id="back-to-top" class="back-to-top" aria-label="Volver arriba"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 
@@ -289,6 +561,7 @@
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			<script src="assets/js/portfolio.js"></script>
 
 	</body>
 </html>
